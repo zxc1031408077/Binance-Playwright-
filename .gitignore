@@ -1,0 +1,9 @@
+.venv/
+venv/
+auth.json
+*.log
+page_dump*.html
+buttons.json
+__pycache__/
+*.pyc
+/.vscode/
